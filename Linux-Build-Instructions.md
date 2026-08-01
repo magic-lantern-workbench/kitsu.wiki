@@ -120,3 +120,65 @@ PREVIEW_FOLDER=$PWD/previews DEBUG=1 MAIL_DEBUG=1 FLASK_DEBUG=1 FLASK_APP=zou.ap
 `````
 
 You can now use the API by requesting _http://localhost:5000_.
+
+# Update database
+
+In case of adding/removing attributes of models, you must generate the DB update file:
+
+`````
+python zou/cli.py migrate-db
+`````
+
+# Event server
+
+To run the Server Events server used to update the web GUI in realtime, use the following command.
+
+`````
+gunicorn --worker-class geventwebsocket.gunicorn.workers.GeventWebSocketWorker -b 127.0.0.1:5001 -w 1 zou.event_stream:app
+`````
+
+# Tests
+
+To run unit tests, we recommend using another database.
+
+## Add ffmpeg
+
+To run all tests, _ffmpeg_ and _ffprobe_ are required.
+
+# Init the search index
+
+The search index can be initialized and reset with the following command:
+
+`````
+INDEXER_KEY=meilimasterkey DB_DATABASE=zoutest zou reset-search index
+`````
+
+## Create a testing database
+
+In the CLI of the hosting, the PostgreSQL DB executes the following:
+
+> ![Note]
+> If Docker, connect with: docker exec -it postgres bash
+
+`````
+sudo su -l postgres
+psql -c 'create database zoutest;' -U postgres
+`````
+
+## Run the tests
+
+In your zou environment workon zou, execute the tests with the DB_DATABASE environment variable:
+
+`````
+INDEXER_KEY=meilimasterkey DB_DATABASE=zoutest py.test
+`````
+
+If you want to run a specific test (you can list several):
+
+`````
+DB_DATABASE=zoutest py.test tests/models/test_entity_type.py
+`````
+
+## Debug email sending
+
+If you set properly the MAIL_DEBUG=1 flag, the body of each sent email is displayed in the console.
