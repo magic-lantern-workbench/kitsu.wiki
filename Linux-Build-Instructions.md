@@ -83,3 +83,40 @@ export WORKON_HOME=directory_for_virtualenvs
 VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
 source ~/.local/bin/virtualenvwrapper.sh
 `````
+
+Create a virtual environment with _mkvirtualenv_:
+
+`````
+mkvirtualenv zou
+workon zou
+`````
+
+Install dependencies:
+
+`````
+pip install -r requirements.txt
+`````
+
+# Init data
+
+Create a database in Postgres named zoudb with user postgres and password mysecretpassword. Then init db:
+
+`````
+python zou/cli.py clear-db
+python zou/cli.py init-db
+python zou/cli.py init-data
+`````
+
+Create a first user:
+
+`````
+python zou/cli.py create-admin super.user@mycgstudio.com --password=mysecretpassword
+`````
+
+Run server:
+
+`````
+PREVIEW_FOLDER=$PWD/previews DEBUG=1 MAIL_DEBUG=1 FLASK_DEBUG=1 FLASK_APP=zou.app INDEXER_KEY=meilimasterkey python zou/debug.py
+`````
+
+You can now use the API by requesting _http://localhost:5000_.
