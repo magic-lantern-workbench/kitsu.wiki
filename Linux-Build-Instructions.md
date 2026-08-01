@@ -10,4 +10,76 @@ Instructions for using the CGWire Docker image can be found at [Kitsu Docker](ht
 
 # Stand-alone Installation
 
-TBD
+These instructions are copied from [Development Environment](https://zou.cg-wire.com/development/). They have been copied to this wiki because that site is saying it will no longer be maintained.
+
+To start with developing on Zou, you need Python 3 installed and a Postgres database instance.
+
+## Database
+
+To run Postgres, we recommend using Docker (it's simpler, and it won't impact your local system):
+
+`````
+sudo docker pull postgres
+sudo docker run \
+    --name postgres \
+    -p 5432:5432 \
+    -e POSTGRES_PASSWORD=mysecretpassword \
+    -d postgres
+`````
+
+## Key-value store
+
+To run Redis, we recommend using Docker again:
+
+`````
+sudo docker pull redis
+sudo docker run \
+    --name redis \
+    -p 6379:6379 \
+    -d redis
+`````
+
+# Indexer
+
+To run Meilisearch, we recommend using Docker again:
+
+`````
+sudo docker pull getmeili/meilisearch:v1.8.3
+sudo docker run -it --rm \
+    --name meilisearch \
+    -p 7700:7700 \
+    -e MEILI_ENV='development' \
+    -e MEILI_MASTER_KEY='meilimasterkey' \
+    -v $(pwd)/meili_data:/meili_data \
+    -d getmeili/meilisearch:v1.8.3
+`````
+
+# FFMPEG
+
+For video operations, FFMPEG is required. For that, install it through your OS package manager:
+
+`````
+sudo apt-get install ffmpeg
+`````
+
+# Source and dependencies
+
+Then get Zou sources:
+
+`````
+git clone git@github.com:cgwire/zou.git
+`````
+
+# Install virtualenvwrapper:
+
+`````
+pip install virtualenvwrapper
+`````
+
+Add configuration for virtualenvwrapper to your .bashrc:
+
+````
+export WORKON_HOME=directory_for_virtualenvs
+VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+source ~/.local/bin/virtualenvwrapper.sh
+`````
