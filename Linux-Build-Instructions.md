@@ -67,7 +67,7 @@ sudo apt-get install ffmpeg
 Then get Zou sources:
 
 `````
-git clone git@github.com:cgwire/zou.git
+git@github.com:magic-lantern-workbench/zou.git
 `````
 
 # Install virtualenvwrapper:
