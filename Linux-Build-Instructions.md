@@ -4,4 +4,10 @@ Instructions for building and installing the Open Source may be found on the Kit
 
 # Docker Instructions
 
+## CGWire Docker Image
+
+Instructions for using the CGWire Docker image can be found at [Kitsu Docker](https://dev.kitsu.cloud/start-here/docker.html).
+
 # Stand-alone Installation
+
+TBD
