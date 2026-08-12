@@ -12,4 +12,4 @@ Instructions for using the CGWire Docker image can be found at [Kitsu Docker](ht
 
 ## Zou Installation
 
-_Zou_, the Kitsu API and database, is required by the Kitsu application. Instructions for installing the _zou_ components may be found at [Magic Lantern Workbench Zou Linux Build Instructions](https://github.com/magic-lantern-workbench/zou/wiki/Linux-Build-Instructions)
+_Zou_, the Kitsu API and database, is required by the Kitsu application. Instructions for installing the _zou_ components may be found at Magic Lantern Workbench Zou [Linux Build Instructions](https://github.com/magic-lantern-workbench/zou/wiki/Linux-Build-Instructions)
