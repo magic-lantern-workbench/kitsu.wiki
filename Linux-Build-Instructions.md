@@ -31,7 +31,9 @@ a simple way to build and run all the components that have been customized for t
 Once Zou is running, you can use the default Docker image for Kitsu.
 
 `````
-KITSU_API_TARGET=http://localhost/api KITSU_EVENT_TARGET=http://localhost npm run dev
+$ git clone git@github.com:magic-lantern-workbench/kitsu.git
+$ cd kitsu
+$ KITSU_API_TARGET=http://localhost/api KITSU_EVENT_TARGET=http://localhost npm run dev
 `````
 
 The credentials for the Docker image are: admin@example.com / mysecretpassword
