@@ -37,7 +37,9 @@ $ npm install
 $ KITSU_API_TARGET=http://localhost/api KITSU_EVENT_TARGET=http://localhost npm run dev
 `````
 
-This opens Vite. Your development server is now running successfully. You can access the project's user interface by opening http://127.0.0.1:8080/ in your web browser.
+This starts **Vite**. Your development server is now running successfully. You can access the project's user interface by opening http://127.0.0.1:8080/ in your web browser.
+
+**Vite** is a modern, ultra-fast build tool used to develop and bundle web applications. It acts as the engine behind your project, serving your code to the browser during development and packaging it for deployment.
 
 ### Stopping Vite
 
