@@ -37,6 +37,8 @@ $ npm install
 $ KITSU_API_TARGET=http://localhost/api KITSU_EVENT_TARGET=http://localhost npm run dev
 `````
 
+This opens Vite. Your development server is now running successfully. You can access the project's user interface by opening http://127.0.0.1:8080/ in your web browser.
+
 The credentials for the Docker image are: admin@example.com / mysecretpassword
 
 
