@@ -10,11 +10,30 @@ Instructions for using the CGWire Docker image can be found at [Kitsu Docker](ht
 
 # Stand-alone Installation
 
+## Dependencies
+
+Kitsu has the following dependencies
+* Node.js (version 20.18 or higher)
+* Zou (up and running on port 5000)
+* Zou Events - optional (up and running on port 5001)
+
 Instructions for building Kitsu may be found at [Development Environment](https://kitsu.cg-wire.com/installation/#development-environment).
 
 ## Zou Installation
 
 _Zou_, the Kitsu API and database, is required by the Kitsu application. Instructions for installing the _zou_ components may be found at Magic Lantern Workbench Zou [Linux Build Instructions](https://github.com/magic-lantern-workbench/zou/wiki/Linux-Build-Instructions)
 
-This discusses a way to build Zou using a Docker Compose file. You may prefer this method in case you want a simple way to build and run
-all the components that have been customized for the Magic Lantern Workbench.
+These Linux Build Instructions discuss a way to build Zou using a Docker Compose file. You may prefer this method in case you want
+a simple way to build and run all the components that have been customized for the Magic Lantern Workbench.
+
+## Kitsu Installation
+
+Once Zou is running, you can use the default Docker image for Kitsu.
+
+`````
+KITSU_API_TARGET=http://localhost/api KITSU_EVENT_TARGET=http://localhost npm run dev
+`````
+
+The credentials for the Docker image are: admin@example.com / mysecretpassword
+
+
