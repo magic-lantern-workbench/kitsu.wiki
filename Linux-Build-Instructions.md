@@ -33,6 +33,7 @@ Once Zou is running, you can use the default Docker image for Kitsu.
 `````
 $ git clone git@github.com:magic-lantern-workbench/kitsu.git
 $ cd kitsu
+$ npm install
 $ KITSU_API_TARGET=http://localhost/api KITSU_EVENT_TARGET=http://localhost npm run dev
 `````
 
