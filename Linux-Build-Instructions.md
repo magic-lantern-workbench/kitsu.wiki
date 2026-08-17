@@ -7,6 +7,7 @@ Instructions for building and installing the Open Source may be found on the Kit
 ## CGWire Docker Image
 
 Instructions for using the CGWire Docker image can be found at [Kitsu Docker](https://dev.kitsu.cloud/start-here/docker.html).
+This is the default Kitsu configuration.
 
 # Stand-alone Installation
 
@@ -18,6 +19,9 @@ Kitsu has the following dependencies
 * Zou Events - optional (up and running on port 5001)
 
 Instructions for building Kitsu may be found at [Development Environment](https://kitsu.cg-wire.com/installation/#development-environment).
+Those instructions are for the default Kitsu configurations.
+
+The rest of these instructions are for the Magic Lantern Workbench Kitsu configuration.
 
 ## Zou Installation
 
@@ -28,13 +32,13 @@ a simple way to build and run all the components that have been customized for t
 
 ## Kitsu Installation
 
-Once Zou is running, you can use the default Docker image for Kitsu.
+Once Zou is running, you can use the Magic Lantern Workbench Zou Docker image for Kitsu.
 
 `````
 $ git clone git@github.com:magic-lantern-workbench/kitsu.git
 $ cd kitsu
 $ npm install
-$ KITSU_API_TARGET=http://localhost/api KITSU_EVENT_TARGET=http://localhost npm run dev
+$ KITSU_API_TARGET=http://localhost:5000 KITSU_EVENT_TARGET=http://localhost:5000 npm run de
 `````
 
 This starts **Vite**. Your development server is now running successfully. You can access the project's user interface by opening http://127.0.0.1:8080/ in your web browser.
