@@ -38,7 +38,7 @@ Once Zou is running, you can use the Magic Lantern Workbench Zou Docker image fo
 $ git clone git@github.com:magic-lantern-workbench/kitsu.git
 $ cd kitsu
 $ npm install
-$ KITSU_API_TARGET=http://localhost:5000 KITSU_EVENT_TARGET=http://localhost:5000 npm run de
+$ KITSU_API_TARGET=http://localhost:5000 KITSU_EVENT_TARGET=http://localhost:5000 npm run dev
 `````
 
 This starts **Vite**. Your development server is now running successfully. You can access the project's user interface by opening http://127.0.0.1:8080/ in your web browser.
