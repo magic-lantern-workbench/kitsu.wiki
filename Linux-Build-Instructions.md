@@ -51,4 +51,12 @@ Use the command 'q' to exit the Vite server.
 
 The credentials for the Docker image are: admin@example.com / mysecretpassword
 
+# Unit Tests
+
+Use the following to run unit tests:
+
+`````
+KITSU_API_TARGET=http://localhost:5000 KITSU_EVENT_TARGET=http://localhost:5001 npm run test:unit
+`````
+
 
