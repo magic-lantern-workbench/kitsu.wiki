@@ -21,7 +21,8 @@ Kitsu has the following dependencies
 Instructions for building Kitsu may be found at [Development Environment](https://kitsu.cg-wire.com/installation/#development-environment).
 Those instructions are for the default Kitsu configurations.
 
-The rest of these instructions are for the Magic Lantern Workbench Kitsu configuration.
+>[!Note]
+> The rest of these instructions are for the Magic Lantern Workbench Kitsu configuration.
 
 ## Zou Installation
 
