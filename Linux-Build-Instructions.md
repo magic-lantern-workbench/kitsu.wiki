@@ -48,6 +48,7 @@ This starts **Vite**. Your development server is now running successfully. You c
 
 >[!Note]
 > If port 8080 is in use, use a different port such as port 8190
+>
 > KITSU_API_TARGET=http://localhost:5010 KITSU_EVENT_TARGET=http://localhost:5001 npm run dev -- --port 8190 --strictPort
 
 ### Stopping Vite
